@@ -977,5 +977,6 @@ ui.timer(DT_REAL, fizyka_krok)
 ui.run(
     title="Symulator toru wodnego",
     port=8080,
+    host="0.0.0.0",
     reload=False,
 )
